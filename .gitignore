@@ -1,0 +1,7 @@
+# Lista blanca: se ignora todo salvo lo indicado abajo,
+# para no subir nunca archivos con datos contables reales.
+*
+!.gitignore
+!README.md
+!requirements.txt
+!generar_percepciones_iva.py
