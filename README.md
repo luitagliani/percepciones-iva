@@ -55,7 +55,3 @@ Siete campos separados por punto y coma: régimen, CUIT del agente, CUIT del int
 ## Tecnologías
 
 Python, Tkinter, openpyxl, xlrd, PyInstaller
-
-## Privacidad
-
-El repositorio no incluye archivos contables ni datos de clientes.
